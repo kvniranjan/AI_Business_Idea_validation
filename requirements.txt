@@ -1,0 +1,21 @@
+# Core AI/LLM Dependencies
+openai>=1.12.0,<2.0.0
+anthropic>=0.18.0,<1.0.0
+
+# Data Validation & Processing
+pydantic>=2.6.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# Configuration Management
+python-dotenv>=1.0.0,<2.0.0
+
+# HTTP Client (for API calls)
+httpx>=0.26.0,<1.0.0
+
+# CLI Interface (optional - for command-line tool)
+click>=8.1.7,<9.0.0
+rich>=13.7.0,<14.0.0
+
+# Web API (optional - if building REST API)
+# fastapi>=0.109.0,<1.0.0
+# uvicorn[standard]>=0.27.0,<1.0.0
